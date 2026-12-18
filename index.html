@@ -352,6 +352,13 @@ footer .disc,footer .legal{margin-top:20px;font-size:.8rem;line-height:1.6;color
 .hnav+.btn+.hgift{margin-left:0}
 @media(min-width:901px) and (max-width:1320px){.hbar .ed-pill{display:none}}
 @media(max-width:640px){.hbar .hgift,.hnav+.btn+.hgift{font-size:.82rem;margin-left:auto}}
+
+  .bonuswrap{position:relative}
+  .bonusbox{position:absolute;right:10px;bottom:10px;width:30%;display:flex;flex-direction:column;align-items:flex-end}
+  .bonusbox img{width:100%;border-radius:6px;display:block;border:3px solid #C8A24B}
+  .bonustag{white-space:nowrap;background:#C8A24B;color:#1B2150;font:700 14px Inter,sans-serif;padding:5px 14px;border-radius:40px;margin-bottom:-12px;position:relative;z-index:2}
+  .bonuslabel{align-self:center;white-space:nowrap;text-align:center;background:#1B2150;color:#F2EBDC;font:700 13px/1.25 Inter,sans-serif;padding:6px 12px;border-radius:12px;margin-top:-18px;position:relative;z-index:2}
+  @media(max-width:520px){.bonustag{font-size:12px;padding:4px 10px}.bonuslabel{font-size:11px;padding:5px 9px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "The Estate Organizer", "url": "https://theestateorganiser.com/", "logo": "https://theestateorganiser.com/assets/og-image.png", "description": "Fill-in-the-blanks workbooks that record your accounts, passwords, wishes and final instructions, so your family is not left guessing.", "sameAs": ["https://www.theestateorganiser.com.au/", "https://theestateorganiser.com/", "https://theestateorganiser.ca/", "https://www.facebook.com/theestateorganiser/"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "The Estate Organizer", "url": "https://theestateorganiser.com/"}</script><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2230204167748434');fbq('track','PageView');</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D26NXBV715"></script>
@@ -484,10 +491,14 @@ footer .disc,footer .legal{margin-top:20px;font-size:.8rem;line-height:1.6;color
         <p class="micro">Digital version only, no physical book</p>
       </div>
       <div class="tile featured">
-        <div class="tile-badge">Most people choose this</div><img class="tileimg" src="/assets/card-both.jpg?v=2" alt="The printed book and the digital edition together">
+        <div class="tile-badge">Most people choose this</div>
+        <div class="bonuswrap">
+          <img class="tileimg" src="/assets/card-printed-clean.jpg?v=3" alt="The printed book">
+          <div class="bonusbox"><span class="bonustag">+ Free bonus</span><img src="/assets/digital-crop.jpg" alt="The digital edition"><span class="bonuslabel">Digital Edition<br>included</span></div>
+        </div>
         <h4>The Printed Book</h4>
         <p class="t-price">$99 <span>USD</span></p>
-        <p class="t-sub">Free shipping, digital copy included free</p>
+        <p class="t-sub">Free shipping. <strong style="color:#1B2150">Free bonus: Digital Edition included ($49 on its own)</strong></p>
         <p class="foryou">For you if you want the book in your hands, to fill in with a pen and keep on the shelf.</p>
         <p class="desc">The printed book posted to you. A digital copy also lands in your inbox tonight at no extra cost. You don't have to use it.</p>
         <p class="bonus empty"></p>
