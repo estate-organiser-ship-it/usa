@@ -269,6 +269,23 @@ ul.ladder b{font-variant-numeric:tabular-nums;color:var(--navy)}
   .cmp table.multi tr.ours-row th,.cmp table.multi tr.ours-row td{background:transparent;border-left:0}
 }
 </style>
+<style>/* 22 Dec 2026 - phone buy buttons: one under the headline, one that stays at the bottom. Phones only. */
+.mbuy,.mbar{display:none}
+@media(max-width:700px){
+.cmp{padding-top:22px}
+.cmp h1{font-size:1.55rem;margin-bottom:12px}
+.mbuy{display:block;background:#fff;border:2px solid #C8A24B;border-radius:12px;overflow:hidden;margin:0 0 22px;text-align:center}
+.mbuy img{display:block;width:100%;height:185px;object-fit:cover;object-position:50% 45%}
+.mbuy .in{padding:14px 16px 16px}
+.mbuy b.h{display:block;font-family:var(--serif,Georgia,serif);color:#1B2150;font-size:21px;line-height:1.25;font-weight:400;margin:0 0 6px}
+.mbuy p{margin:0 0 10px;font-size:16px;line-height:1.45}
+.mbuy p.r{font-size:13px;color:#5B574F;margin:10px 0 0}
+.mbuy .btn{display:block;padding:15px 10px;margin:0}
+.mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#1B2150;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .25s}
+.mbar.on{transform:none}
+.mbar .btn{display:block;text-align:center;padding:14px 10px;margin:0}
+body{padding-bottom:76px}
+}</style>
 </head><body>
 <header>
   <div class="hbar">
@@ -280,6 +297,15 @@ ul.ladder b{font-variant-numeric:tabular-nums;color:var(--navy)}
 <section class="cmp"><div class="wrap">
 <div class="eyebrow">Compared</div>
 <h1>The American Estate Kit: reviews, who sells it and how it compares</h1>
+<div class="mbuy">
+  <img src="/assets/card-printed-clean.jpg" alt="The Estate Organizer, printed and coil bound" width="1200" height="800">
+  <div class="in">
+    <b class="h">Theirs you print at home. Ours arrives printed and bound.</b>
+    <p>Shipped free anywhere in the United States, with the digital edition included.</p>
+    <a class="btn" href="https://checkout.theestateorganiser.com/printed-book-order">Get the printed book, $99</a>
+    <p class="r">Rated 4.9 out of 5 on ProductReview</p>
+  </div>
+</div>
 <p class="lede">The American Estate Kit is a digital kit sold by HELP SENIOR, LLC, a limited liability company incorporated in Delaware. Its three packs are listed at $49, $89 and $149, and showed Christmas prices of $39, $69 and $99 when we checked. It arrives by email for you to print at home or fill in on screen.</p>
 <p class="lede">If you searched for reviews or complaints, their home page shows 4.7 out of 5 beside &#8220;20,000+ happy families&#8221;. Their own reviews page says they have not published a verified collection of US customer reviews there, and it links to a Trustpilot profile. That is the place to read buyers&#8217; own words. Their site offers a 30-day money-back guarantee.</p>
 <p class="lede">We make The Estate Organizer, so read the rest with that in mind. Ours is a coil bound book printed to order and shipped to you, a fillable digital edition, or both together, written for American families. Below is what each of us publishes, side by side.</p>
@@ -436,4 +462,8 @@ document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e
 
 <script>/* 12 Sep 2026 - carries the remembered traffic source across to the checkout link, so cold buyers get a lead_source too. Nothing visible. */
 (function(){try{document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href*="checkout.theestateorganiser."]'):null;if(!a)return;var s='';try{s=sessionStorage.getItem('eo_src')||''}catch(x){}if(!s)s='site '+location.pathname;var u=new URL(a.href);if(!u.searchParams.get('eo_src')){u.searchParams.set('eo_src',s.slice(0,200));a.href=u.toString()}},true)}catch(e){}})();</script>
+
+<div class="mbar" id="mbar"><a class="btn" href="https://checkout.theestateorganiser.com/printed-book-order">Get the printed book, $99</a></div>
+<script>/* 22 Dec 2026 - the bottom button shows once the top one has scrolled away, and hides while another buy button is on screen. */
+(function(){try{var bar=document.getElementById('mbar');if(!bar||!('IntersectionObserver' in window))return;var seen={};var els=[].slice.call(document.querySelectorAll('.mbuy,.ctaband'));var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[els.indexOf(e.target)]=e.isIntersecting});var any=false;for(var k in seen){if(seen[k])any=true}bar.classList.toggle('on',!any&&window.scrollY>200)},{threshold:0.05});els.forEach(function(el){io.observe(el)})}catch(e){}})();</script>
 </body></html>
