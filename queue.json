@@ -11,6 +11,10 @@
     { "date": "2026-12-17", "slug": "va-headstone-marker-for-veterans" },
     { "date": "2026-12-24", "slug": "social-security-survivor-benefits" },
     { "date": "2026-12-31", "slug": "savings-bonds-after-death-treasury-hunt" },
-    { "date": "2027-01-07", "slug": "va-burial-allowance" }
+    { "date": "2027-01-07", "slug": "va-burial-allowance" },
+    { "date": "2027-01-14", "slug": "form-1041-estate-income-tax-return" },
+    { "date": "2027-01-21", "slug": "va-dependency-indemnity-compensation" },
+    { "date": "2027-01-28", "slug": "federal-estate-tax-form-706" },
+    { "date": "2027-02-04", "slug": "stepped-up-basis-inherited-property" }
   ]
 }
